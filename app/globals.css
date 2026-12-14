@@ -26,3 +26,44 @@
 .fulltext-hits{list-style:none;margin:0;padding:0;display:grid;gap:14px}.fulltext-hits>li{padding:12px 15px;border:1px solid #e7e1d7;background:#fffdf9}.ft-title{font:16px "Noto Serif SC",serif;color:#2d4a38}.ft-title:hover{color:#9b2226}.ft-author{font-size:11px;color:#8d8f84;margin-left:8px}.fulltext-hits p{font-size:13px;line-height:1.9;color:#5b6056;margin:5px 0 0}.fulltext-hits mark{background:#f3e3b5;color:#7a2a1d;padding:0 1px}.fulltext-hits ul{list-style:none;margin:6px 0 0;padding:0 0 0 12px;border-left:2px solid #e4dfd5}.fulltext-hits ul li{margin:6px 0}.fulltext-hits ul b{font-weight:500;font-size:13px;color:#2d6a4f}.ft-more{display:block;margin:16px auto 0;padding:8px 22px;border:1px solid #2d6a4f;background:transparent;color:#2d6a4f;font-size:12px;cursor:pointer}.ft-more:hover{background:#2d6a4f;color:#fff}
 /* 页脚：稍深纸色 --paper-deep */
 .site-footer{background:var(--paper-deep);color:var(--ink);border-top:1px solid var(--line)}.footer-brand .brand-mark{border-color:#c9c1b2;color:var(--green)}.footer-brand .brand b{color:var(--ink)}.footer-brand .brand small{color:#758070}.footer-brand p{color:#6e7168}.footer-links b{color:#2d4a38}.footer-links a{color:#5e6258}.footer-links a:hover{color:var(--green)}.footer-bottom{border-top-color:var(--line);color:#85877b}
+/* ===== 2026-12 品牌更新：新 Logo、采药人像、公益热线与 UI 细节 ===== */
+:root{--radius:6px;--shadow-soft:0 1px 2px rgba(40,47,37,.04),0 8px 24px rgba(40,47,37,.05);--shadow-lift:0 2px 4px rgba(40,47,37,.05),0 18px 36px rgba(40,47,37,.1)}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+/* 顶栏与热线 */
+.topline-right{display:flex;align-items:center;gap:18px}.topline-hotline{display:inline-flex;align-items:center;gap:6px;color:#f3e7c9;font-weight:500;letter-spacing:.06em;padding-left:18px;border-left:1px solid rgba(255,255,255,.18)}.topline-hotline:hover{color:#fff}
+/* 页头 Logo */
+.site-header{background:rgba(247,244,237,.92);box-shadow:0 1px 0 rgba(255,255,255,.6) inset}
+.brand-logo{gap:14px}.brand-logo img{display:block;height:48px;width:auto}.brand-tag{display:block;font-size:10.5px;line-height:1.55;letter-spacing:.2em;color:#7a7d70;padding-left:14px;border-left:1px solid #d9d1c2}
+.main-nav a{padding:6px 0}.main-nav a.active:after{bottom:-4px}
+.nav-search{border-radius:999px;padding:0 14px;background:rgba(255,255,255,.5);transition:all .2s}
+/* 首屏：采药人像 */
+.home-hero{background:linear-gradient(105deg,var(--paper) 0%,#f3efe5 50%,#ebeadd 100%)}
+.hero-art{opacity:.38;right:12%;width:52%;filter:saturate(.8)}
+.hero-portrait{position:absolute;z-index:2;margin:0;right:max(28px,calc((100vw - 1144px)/2 + 30px));bottom:0;height:94%;pointer-events:none}
+.hero-portrait img{display:block;height:100%;width:auto;filter:drop-shadow(0 18px 26px rgba(90,70,40,.16));animation:hero-rise 1s cubic-bezier(.2,.7,.2,1) both}
+.hero-portrait:before{content:"";position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);width:70%;height:34px;border-radius:50%;background:radial-gradient(closest-side,rgba(90,75,50,.14),transparent);z-index:-1}
+@keyframes hero-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero-hotline{display:inline-flex;align-items:baseline;gap:8px;margin-top:14px;font-size:12px;color:#6e7168;letter-spacing:.1em;border-bottom:1px solid #cfc6b4;padding-bottom:2px}.hero-hotline b{font:600 18px Georgia,"Noto Serif SC",serif;color:var(--red);letter-spacing:.04em}.hero-hotline:hover{border-color:var(--red)}
+/* 卡片与按钮细节 */
+.herb-card,.book-card,.article-card,.culture-card,.fulltext-hits>li{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-soft);border-color:#e7e0d3}
+.herb-card:hover,.book-card:hover,.article-card:hover{box-shadow:var(--shadow-lift);border-color:#cdd6c6}
+.btn-primary,.btn-outline{border-radius:999px;padding:11px 22px}.btn-primary{box-shadow:0 6px 16px rgba(45,106,79,.22)}
+.intro-band{border-radius:var(--radius);background:linear-gradient(90deg,#efeee4,#f3f0e7)}
+.pathway{border-radius:var(--radius);overflow:hidden;background:rgba(255,253,249,.55)}
+.section-heading h2{position:relative}.filter-chip{border-radius:999px}.search-form{border-radius:999px;overflow:hidden}.search-form input{padding:0 16px}
+.notice-box,.toc-box,.admin-card{border-radius:var(--radius)}
+/* 页脚 */
+.footer-brand .brand-logo img{height:52px}.footer-brand .brand-tag{color:#7f7a6c;border-left-color:#d4cab8}
+.footer-hotline{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding:10px 18px 10px 10px;border:1px solid #ddd2bf;border-radius:999px;background:rgba(255,255,255,.45);transition:all .2s}
+.footer-hotline>span:first-child{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff}
+.footer-hotline small{display:block;font-size:10px;letter-spacing:.18em;color:#8a8577}.footer-hotline b{display:block;font:600 19px/1.2 Georgia,"Noto Serif SC",serif;color:#3b3329;letter-spacing:.05em}
+.footer-hotline:hover{border-color:var(--red);background:#fff}
+/* 关于页：线描人像 */
+.about-figure{display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:center;margin-top:34px;padding:28px 36px;background:var(--paper-deep);border:1px solid #e4dccd;border-radius:var(--radius)}
+.about-figure img{width:100%;height:auto;mix-blend-mode:multiply}.about-figure h2{font:500 25px "Noto Serif SC",serif;letter-spacing:.1em;margin:6px 0 12px;color:#2d4a38}.about-figure p{font-size:14px;line-height:2;color:#5f6359;margin:0 0 16px}
+.about-hotline{display:inline-block;font-size:13px;color:#6e7168}.about-hotline b{font:600 18px Georgia,serif;color:var(--red)}
+@media(max-width:1000px){.hero-portrait{height:80%;right:18px}.hero-art{right:0}.brand-tag{display:none}}
+@media(max-width:700px){.nav-search{padding:0;width:38px}.topline{justify-content:center}.topline>span:first-child{display:none}.topline-hotline{border-left:0;padding-left:0}
+ .brand-logo img{height:40px}.hero-art{display:none}.hero-portrait{height:240px;top:22px;bottom:auto;right:50%;transform:translateX(50%)}.hero-portrait:before{display:none}.hero-content{padding-top:278px}
+ .footer-hotline b{font-size:17px}.about-figure{grid-template-columns:1fr;padding:22px;gap:18px;text-align:center}.about-figure img{max-width:170px;margin:auto}}
+@media(prefers-reduced-motion:reduce){.hero-portrait img,.fade-in{animation:none}}
