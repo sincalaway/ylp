@@ -1,6 +1,11 @@
 services:
   yuluoping:
-    build: .
+    build:
+      context: .
+      args:
+        # 国内服务器可在 .env 中设置 NPM_REGISTRY=https://registry.npmmirror.com
+        NPM_REGISTRY: ${NPM_REGISTRY:-https://registry.npmjs.org}
+        NODE_IMAGE: ${NODE_IMAGE:-node:22-alpine}
     container_name: yuluoping-herbal
     restart: unless-stopped
     ports:
