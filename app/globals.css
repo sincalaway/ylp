@@ -67,3 +67,5 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
  .brand-logo img{height:40px}.hero-art{display:none}.hero-portrait{height:240px;top:22px;bottom:auto;right:50%;transform:translateX(50%)}.hero-portrait:before{display:none}.hero-content{padding-top:278px}
  .footer-hotline b{font-size:17px}.about-figure{grid-template-columns:1fr;padding:22px;gap:18px;text-align:center}.about-figure img{max-width:170px;margin:auto}}
 @media(prefers-reduced-motion:reduce){.hero-portrait img,.fade-in{animation:none}}
+.footer-legal{display:flex;flex-wrap:wrap;gap:4px 16px}.footer-legal a{color:inherit}.footer-legal a:hover{color:var(--green);text-decoration:underline;text-underline-offset:3px}.detail-content a{color:var(--green)}
+@media(max-width:700px){.footer-legal{gap:2px 12px}}
